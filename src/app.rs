@@ -7,6 +7,7 @@ use egui::{
 };
 use egui_extras::{Column, TableBuilder};
 
+use crate::icon::paint_logo;
 use crate::saver::save_xlsx_edits;
 use crate::styles::{relative_luminance, CellStyle, MergeRegion};
 use crate::theme::Palette;
@@ -570,14 +571,20 @@ impl RxlsxApp {
                         .fill(p.accent_soft)
                         .stroke(Stroke::new(1.0_f32, p.accent))
                         .corner_radius(CornerRadius::same(5))
-                        .inner_margin(Margin::symmetric(9, 3))
+                        .inner_margin(Margin::symmetric(7, 3))
                         .show(ui, |ui| {
-                            ui.label(
-                                RichText::new("Rxlsx")
-                                    .strong()
-                                    .size(12.5)
-                                    .color(p.accent_text),
-                            );
+                            ui.horizontal(|ui| {
+                                ui.spacing_mut().item_spacing.x = 5.0;
+                                let (icon_rect, _) =
+                                    ui.allocate_exact_size(Vec2::splat(18.0), Sense::hover());
+                                paint_logo(ui.painter(), icon_rect);
+                                ui.label(
+                                    RichText::new("Rxlsx")
+                                        .strong()
+                                        .size(12.5)
+                                        .color(p.accent_text),
+                                );
+                            });
                         });
 
                     ui.separator();
@@ -1783,6 +1790,10 @@ impl RxlsxApp {
                 .inner_margin(Margin::symmetric(36, 32))
                 .show(ui, |ui| {
                     ui.vertical_centered(|ui| {
+                        let (logo_rect, _) =
+                            ui.allocate_exact_size(Vec2::splat(88.0), Sense::hover());
+                        paint_logo(ui.painter(), logo_rect);
+                        ui.add_space(10.0);
                         ui.label(
                             RichText::new("Rxlsx Viewer")
                                 .size(22.0)

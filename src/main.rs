@@ -1,4 +1,5 @@
 mod app;
+mod icon;
 mod saver;
 mod styles;
 mod theme;
@@ -14,6 +15,7 @@ fn main() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title("Rxlsx Viewer")
+            .with_icon(icon::window_icon())
             .with_inner_size([1280.0, 780.0])
             .with_min_inner_size([720.0, 460.0])
             .with_drag_and_drop(true),

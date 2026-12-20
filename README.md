@@ -1,6 +1,12 @@
-# Rxlsx Viewer
+<p align="center">
+  <img src="assets/logo.svg" alt="Rxlsx Viewer logo" width="136" />
+</p>
 
-A lightweight, fast `.xlsx` / `.xls` / `.xlsb` / `.ods` spreadsheet viewer (with minimal cell editing & style-preserving `.xlsx` saving) built with **Rust**, **calamine**, and **egui**.
+<h1 align="center">Rxlsx Viewer</h1>
+
+<p align="center">
+  A lightweight, fast <code>.xlsx</code> / <code>.xls</code> / <code>.xlsb</code> / <code>.ods</code> spreadsheet viewer & minimal editor built with <strong>Rust</strong>, <strong>calamine</strong>, and <strong>egui</strong>.
+</p>
 
 ## Features
 - **Fast native single binary** (~8.8 MB stripped release build)

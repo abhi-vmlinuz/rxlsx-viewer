@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1fa85b"/>
+      <stop offset="55%" stop-color="#16803c"/>
+      <stop offset="100%" stop-color="#0b4620"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#052e16" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="sheetGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eaf4ee"/>
+    </linearGradient>
+    <linearGradient id="headerBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f5c2b"/>
+      <stop offset="100%" stop-color="#197c44"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#0a2e1a"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#041c0d" flood-opacity="0.4"/>
+    </filter>
+    <filter id="badgeShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#041b0d" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <!-- Rust-inspired Gear / Bearing Outer Silhouette -->
+  <path d="M 232.00,128.00 L 231.88,132.90 L 245.53,138.49 L 244.24,148.29 L 229.61,150.16 L 228.46,154.92 L 227.08,159.62 L 238.81,168.55 L 235.03,177.68 L 220.42,175.70 L 218.07,180.00 L 215.52,184.18 L 224.54,195.85 L 218.53,203.69 L 204.92,197.99 L 201.54,201.54 L 197.99,204.92 L 203.69,218.53 L 195.85,224.54 L 184.18,215.52 L 180.00,218.07 L 175.70,220.42 L 177.68,235.03 L 168.55,238.81 L 159.62,227.08 L 154.92,228.46 L 150.16,229.61 L 148.29,244.24 L 138.49,245.53 L 132.90,231.88 L 128.00,232.00 L 123.10,231.88 L 117.51,245.53 L 107.71,244.24 L 105.84,229.61 L 101.08,228.46 L 96.38,227.08 L 87.45,238.81 L 78.32,235.03 L 80.30,220.42 L 76.00,218.07 L 71.82,215.52 L 60.15,224.54 L 52.31,218.53 L 58.01,204.92 L 54.46,201.54 L 51.08,197.99 L 37.47,203.69 L 31.46,195.85 L 40.48,184.18 L 37.93,180.00 L 35.58,175.70 L 20.97,177.68 L 17.19,168.55 L 28.92,159.62 L 27.54,154.92 L 26.39,150.16 L 11.76,148.29 L 10.47,138.49 L 24.12,132.90 L 24.00,128.00 L 24.12,123.10 L 10.47,117.51 L 11.76,107.71 L 26.39,105.84 L 27.54,101.08 L 28.92,96.38 L 17.19,87.45 L 20.97,78.32 L 35.58,80.30 L 37.93,76.00 L 40.48,71.82 L 31.46,60.15 L 37.47,52.31 L 51.08,58.01 L 54.46,54.46 L 58.01,51.08 L 52.31,37.47 L 60.15,31.46 L 71.82,40.48 L 76.00,37.93 L 80.30,35.58 L 78.32,20.97 L 87.45,17.19 L 96.38,28.92 L 101.08,27.54 L 105.84,26.39 L 107.71,11.76 L 117.51,10.47 L 123.10,24.12 L 128.00,24.00 L 132.90,24.12 L 138.49,10.47 L 148.29,11.76 L 150.16,26.39 L 154.92,27.54 L 159.62,28.92 L 168.55,17.19 L 177.68,20.97 L 175.70,35.58 L 180.00,37.93 L 184.18,40.48 L 195.85,31.46 L 203.69,37.47 L 197.99,51.08 L 201.54,54.46 L 204.92,58.01 L 218.53,52.31 L 224.54,60.15 L 215.52,71.82 L 218.07,76.00 L 220.42,80.30 L 235.03,78.32 L 238.81,87.45 L 227.08,96.38 L 228.46,101.08 L 229.61,105.84 L 244.24,107.71 L 245.53,117.51 L 231.88,123.10 Z" fill="url(#bgGrad)" stroke="#073116" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Inner Machined Bearing Ring -->
+  <circle cx="128" cy="128" r="99" fill="none" stroke="url(#ringGrad)" stroke-width="10"/>
+  <circle cx="128" cy="128" r="85" fill="none" stroke="#86efac" stroke-opacity="0.22" stroke-width="2"/>
+  <g>
+    <circle cx="220.00" cy="128.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="207.67" cy="174.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="174.00" cy="207.67" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="128.00" cy="220.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="82.00" cy="207.67" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="48.33" cy="174.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="36.00" cy="128.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="48.33" cy="82.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="82.00" cy="48.33" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="128.00" cy="36.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="174.00" cy="48.33" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+    <circle cx="207.67" cy="82.00" r="3.2" fill="#86efac" fill-opacity="0.38"/>
+  </g>
+
+  <!-- Elevated Spreadsheet Card -->
+  <g filter="url(#dropShadow)">
+    <rect x="52" y="54" width="144" height="140" rx="16" fill="url(#sheetGrad)"/>
+    <path d="M52 70 Q52 54 68 54 L180 54 Q196 54 196 70 L196 88 L52 88 Z" fill="url(#headerBar)"/>
+    <rect x="52" y="124" width="144" height="35" fill="#d9ecdf" opacity="0.72"/>
+    <g stroke="#b8d8c4" stroke-width="2.2">
+      <line x1="96" y1="88" x2="96" y2="194"/>
+      <line x1="146" y1="88" x2="146" y2="194"/>
+      <line x1="52" y1="124" x2="196" y2="124"/>
+      <line x1="52" y1="159" x2="196" y2="159"/>
+    </g>
+    <!-- Header Accents -->
+    <circle cx="72" cy="71" r="4" fill="#86efac"/>
+    <rect x="86" y="67.5" width="42" height="7" rx="3.5" fill="#ffffff" opacity="0.92"/>
+    <rect x="138" y="67.5" width="44" height="7" rx="3.5" fill="#ffffff" opacity="0.45"/>
+    <!-- Data Bars -->
+    <rect x="62" y="102" width="22" height="7" rx="3.5" fill="#4b7b5f" opacity="0.78"/>
+    <rect x="106" y="102" width="30" height="7" rx="3.5" fill="#4b7b5f" opacity="0.48"/>
+    <rect x="156" y="102" width="28" height="7" rx="3.5" fill="#4b7b5f" opacity="0.48"/>
+    <rect x="62" y="138" width="22" height="7" rx="3.5" fill="#4b7b5f" opacity="0.78"/>
+    <rect x="106" y="138" width="24" height="7" rx="3.5" fill="#4b7b5f" opacity="0.48"/>
+    <rect x="156" y="138" width="26" height="7" rx="3.5" fill="#4b7b5f" opacity="0.48"/>
+    <!-- Active Highlighted Cell -->
+    <rect x="96" y="159" width="50" height="35" fill="#22c55e" fill-opacity="0.22"/>
+    <rect x="96" y="159" width="50" height="35" fill="none" stroke="#16a34a" stroke-width="3"/>
+    <rect x="142" y="190" width="7" height="7" rx="1.5" fill="#16a34a"/>
+    <rect x="62" y="173" width="22" height="7" rx="3.5" fill="#4b7b5f" opacity="0.78"/>
+    <rect x="106" y="173" width="30" height="7" rx="3.5" fill="#0f5c2b"/>
+  </g>
+
+  <!-- Crisp Squircle Vector "R" Badge -->
+  <g filter="url(#badgeShadow)">
+    <rect x="158" y="156" width="54" height="54" rx="15" fill="url(#badgeGrad)" stroke="#4ade80" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M174.5 197 V169 H188 C194.2 169 197.8 172.5 197.8 177.9 C197.8 182.3 195.3 185.5 190.8 186.6 L198.5 197 H190.7 L184 187.2 H181 V197 Z M181 175.1 V181.8 H187.2 C189.8 181.8 191.2 180.4 191.2 178.4 C191.2 176.5 189.8 175.1 187.2 175.1 Z" fill="#ffffff"/>
+  </g>
+</svg>
