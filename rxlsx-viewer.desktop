@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Rxlsx Viewer
+Comment=Lightweight read-only XLSX/XLS/XLSB/ODS spreadsheet viewer
+Exec=rxlsx-viewer %f
+Terminal=false
+Type=Application
+Icon=x-office-spreadsheet
+Categories=Office;Spreadsheet;Utility;
+MimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;application/vnd.ms-excel.sheet.binary.macroEnabled.12;application/vnd.ms-excel;application/vnd.oasis.opendocument.spreadsheet;
+StartupNotify=true
