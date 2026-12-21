@@ -27,8 +27,8 @@ install = ''
 key = ''
 
 [package]
-formats = []
-maintainer = ''
+formats = ['tar.gz', 'rpm']
+maintainer = 'Abhishek Vincent'
 description = ''
-license = ''
+license = 'Apache-2.0'
 homepage = ''
